@@ -1,0 +1,204 @@
+
+=== 1. Overall size and date range (whole state)  (0.2s, 1 rows)
+ total_rows  unparseable_dates first_sample last_sample
+    2317268                  4   1900-01-02  2026-03-05
+
+=== 2. Rows by county (top 15)  (0.2s, 15 rows)
+             countyname  n_rows
+                 Orange  900492
+              San Diego  385313
+            Los Angeles  323478
+                Ventura  144933
+              San Mateo   87387
+             Santa Cruz   82306
+        Long Beach City   71576
+        San Luis Obispo   69241
+          San Francisco   63367
+          Santa Barbara   60087
+                  Marin   46197
+               Monterey   22847
+East Bay Parks District   21541
+                 Sonoma   15865
+               Humboldt   11357
+
+=== 3. Orange County: which indicators (parameter) appear, and in what units?  (0.2s, 8 rows)
+      parameter      unit  n_rows
+   Enterococcus CFU/100ml  231520
+Fecal Coliforms CFU/100ml  223323
+Total Coliforms CFU/100ml  221931
+Total Coliforms MPN/100ml  116543
+Fecal Coliforms MPN/100ml   58762
+   Enterococcus MPN/100ml   38829
+        E. Coli MPN/100ml    9580
+        E. Coli CFU/100ml       4
+
+=== 4. Orange County Enterococcus: rows per year (is the 5-year window big enough?)  (0.2s, 30 rows)
+  yr  n_rows  n_stations
+1997    2729          36
+1998    5729          56
+1999   10202         141
+2000   11919         143
+2001   11577         148
+2002   11119         150
+2003   13618         151
+2004   13458         151
+2005   12192         151
+2006   12383         151
+2007   12313         149
+2008   12771         149
+2009   12084         149
+2010   10392         144
+2011    9002         143
+2012    9624         134
+2013    7417         137
+2014    7414         136
+2015    8342         185
+2016    7840         183
+2017    7945         182
+2018    7989         179
+2019    7877         180
+2020    7034         174
+2021    7334         174
+2022    7046         182
+2023    7237         182
+2024    7313         178
+2025    7389         176
+2026    1060         166
+
+=== 5. Orange County Enterococcus, last 5 years: samples by calendar month  (0.4s, 12 rows)
+ month  n_rows
+     1    2839
+     2    2498
+     3    2771
+     4    3298
+     5    3328
+     6    3228
+     7    2871
+     8    3205
+     9    2994
+    10    2917
+    11    3025
+    12    3054
+
+=== 6. Find my spots: Doheny, Bolsa Chica, Newport/Blackies stations  (0.2s, 82 rows)
+             beach_name station_id station_name                                          station_description  n_entero_rows   first_dt    last_dt
+     Aliso County Beach        664          S12                                         Treasure Island Pier           2408 1997-01-03 2026-01-27
+Bolsa Chica State Beach         52          39N                                            Bolsa Chica Beach           3879 1998-03-19 2026-02-17
+Bolsa Chica State Beach         44          33N                                          Bolsa Chica Reserve           3885 1998-03-19 2026-02-17
+Bolsa Chica State Beach        762        CBCW1                                         Bolsa Chica Wetlands            140 2007-02-15 2013-11-25
+Bolsa Chica State Beach        824         BCO1 Sample location at center of bridge crossing inlet to wet...            356 2015-03-17 2022-05-10
+      Dana Point Harbor        183        BDP08                                                         Pier           1219 1999-03-31 2026-02-23
+     Doheny State Beach        660          S-1                                          1000' South Outfall           1988 1997-01-02 2026-01-26
+     Doheny State Beach        678          S-3                                         2000\' South Outfall           1909 1997-01-02 2026-01-26
+     Doheny State Beach        607        ODB05                                    250' south of San Juan Ck            450 2001-05-03 2009-10-29
+     Doheny State Beach        682          S-5                                          3000' South Outfall           1895 1997-01-02 2026-01-26
+     Doheny State Beach        686          S-7                                          4000' South Outfall           1311 1997-01-02 2015-03-30
+     Doheny State Beach        843        DSB1Z                         Doheny State Beach - End of the park            548 2015-04-06 2026-01-26
+     Doheny State Beach        846        DSB4Z                Doheny State Beach - South Day Use Area Drain            552 2015-04-06 2026-01-26
+     Doheny State Beach        606        ODB02                                                  North Beach            622 1999-03-30 2015-03-06
+     Doheny State Beach        847        DSB5Z                                     North Beach - Zero Point            609 2015-04-06 2026-01-26
+     Doheny State Beach        252        CDBNC                                            North Beach Creek            516 1999-03-30 2009-10-29
+     Doheny State Beach        674          S-2                                      North of San Juan Creek           2024 1997-01-02 2026-01-26
+     Doheny State Beach        243          C-1                                         San Juan Creek Mouth           1088 1997-01-02 2011-02-28
+     Doheny State Beach        891        SJC1D San Juan Creek Ocean Interface at Doheny State Beach - Do...            241 2015-07-21 2026-02-20
+     Doheny State Beach        892        SJC1U San Juan Creek Ocean Interface at Doheny State Beach - Up...            238 2015-07-21 2026-02-20
+     Doheny State Beach        893        SJC1Z San Juan Creek Ocean Interface at Doheny State Beach - Ze...            639 2015-04-06 2026-02-20
+     Doheny State Beach        658          S-0                                          Surfzone at Outfall           1950 1997-01-02 2026-02-20
+     Doheny State Beach        244          C-2                                         Upper San Juan Creek            969 1997-01-02 2011-02-28
+     Doheny State Beach        845        DSB4U                                                          NaN              7 2016-01-04 2024-02-20
+     Doheny State Beach        844        DSB4D                                                          NaN              7 2016-01-04 2024-02-20
+     Doheny State Beach        841        DSB1D                                                          NaN              6 2018-01-18 2024-02-20
+     Doheny State Beach        842        DSB1U                                                          NaN              6 2018-01-18 2024-02-20
+     Huntington Harbour        195        BHH08                                                    Bolsa Bay            506 1999-03-31 2009-10-28
+            Newport Bay        217        BNB17                                                  10th Street           1387 1999-03-29 2026-02-23
+            Newport Bay        216        BNB15                                                  15th Street           1361 1999-03-29 2026-02-23
+                    ...        ...          ...                                                          ...            ...        ...        ...
+            Newport Bay        206        BNB01                                                  Park Avenue           1371 1999-03-29 2026-02-23
+            Newport Bay        230        BNB29                                             Promontory Point           1344 1999-03-29 2026-02-23
+            Newport Bay        214        BNB12                                                Rhine Channel           1388 1999-03-29 2026-02-23
+            Newport Bay        222        BNB23                                                  Rocky Point           1049 1998-10-19 2019-11-25
+            Newport Bay        208        BNB03                                                  Ruby Avenue           1352 1999-03-29 2026-02-23
+            Newport Bay        265        CNBCD                                    San Diego Crk @ Campus Dr            572 1999-03-29 2011-02-23
+            Newport Bay        275        CNBSA                                      Santa Ana Delhi Channel            589 1999-03-29 2011-02-23
+            Newport Bay        219        BNB20                                              Sapphire Avenue           1366 1999-03-29 2026-02-23
+            Newport Bay        228        BNB26                                                     Ski Zone            274 1999-04-26 2019-02-19
+            Newport Bay        227        BNB25                                               Vaughns Launch            531 1999-04-26 2022-05-09
+            Newport Bay        210        BNB07                                                    Via Genoa           1353 1999-03-29 2026-02-23
+          Newport Beach         16          15S                                                15th/16th St.           3875 1998-03-19 2026-02-18
+          Newport Beach         76           9S                                                  38th Street           3889 1998-03-19 2026-02-18
+          Newport Beach         71           6S                                             52nd/53rd Street           3870 1998-03-19 2026-02-18
+          Newport Beach         26          21S                                                  Balboa Pier           3870 1998-03-19 2026-02-18
+          Newport Beach        263        CNBBG                                                   Buck Gully            526 1999-03-30 2009-10-27
+          Newport Beach         38          29S                                               Corona Del Mar           4041 1998-04-01 2026-02-18
+          Newport Beach        613        ONB31                                               Liittle Corona            583 1999-03-30 2015-03-27
+          Newport Beach        771         BGCD                                    Little Corona - Downcoast            810 2010-01-05 2026-02-18
+          Newport Beach        772         BGCU                                      Little Corona - Upcoast            791 2010-01-05 2026-02-18
+          Newport Beach         10          12S                                                 Newport Pier            858 2001-09-19 2005-06-15
+          Newport Beach         55           3S                                                Orange Street           3874 1998-03-19 2026-02-18
+          Newport Beach        696        SAR-S                                      Santa Ana River - South           2327 2002-09-25 2012-06-29
+          Newport Beach         34          27S                                                    The Wedge           3867 1998-03-19 2026-02-18
+          Newport Beach        825          BGC                                                          NaN              3 2018-07-05 2025-06-25
+         Newport Slough        238        BNS02                                                 Grant Street           1154 2001-03-07 2026-02-10
+         Newport Slough        237        BNS01                                             Lancaster Street           1175 2001-03-07 2026-02-25
+San Clemente City Beach        672         S-19                                          450\' North of Pier           1783 1997-01-02 2026-02-24
+San Clemente City Beach        874        PIERZ                               San Clemente Pier - Zero Point            577 2015-04-06 2026-02-24
+    Seal Beach Surfside        621        OSB05                                       100 yds South of  Pier           1214 2002-07-17 2026-02-17
+
+=== 7. All Orange County beaches with Enterococcus data (for picking comparison beaches)  (0.2s, 24 rows)
+              beach_name  n_stations  n_entero_rows   first_dt    last_dt
+             Newport Bay          35          42530 1998-10-19 2026-02-25
+           Newport Beach          14          33184 1998-03-19 2026-02-18
+      Aliso County Beach          14          25226 1997-01-03 2026-02-20
+  Huntington State Beach           5          21755 1998-03-19 2026-02-18
+      Doheny State Beach          21          17575 1997-01-02 2026-02-20
+      Huntington Harbour          14          16326 1999-03-31 2026-02-25
+            Laguna Beach          38          16139 1997-01-07 2026-02-23
+       Dana Point Harbor          14          15253 1997-01-02 2026-02-23
+   Huntington City Beach           4          15034 1998-03-19 2026-02-17
+ Crystal Cove State Park          20          13174 1998-04-01 2026-02-23
+ San Clemente City Beach          26           8667 1997-01-02 2026-02-24
+ Bolsa Chica State Beach           4           8260 1998-03-19 2026-02-17
+     Seal Beach Surfside           7           8197 1999-03-01 2026-02-25
+              Dana Point           3           6898 1997-01-02 2026-02-23
+ Capistrano Bay District           3           3691 1997-01-02 2026-02-24
+      Poche County Beach           4           3486 1997-01-02 2026-02-24
+San Clemente State Beach           2           3354 1997-01-02 2026-02-24
+           Monarch Beach           4           2595 1999-03-30 2026-02-25
+      South Laguna Beach           1           2361 1997-01-07 2026-02-04
+          Newport Slough           2           2329 2001-03-07 2026-02-25
+        Capistrano Beach           2           1892 1997-01-02 2026-02-24
+     Sunset County Beach           1           1335 1999-03-31 2026-02-17
+             Emerald Bay           1            555 1999-03-30 2015-03-02
+ Salt Creek County Beach           1            533 1999-03-30 2009-10-27
+
+=== 8. Qualifiers on OC Enterococcus results (how are "<10", ">24196" etc. coded?)  (0.2s, 6 rows)
+qualifier     qualifierdescription  n_rows
+        =                 Equal to  164843
+        <                Less than   97988
+       >= Greater than or equal to    5473
+        >             Greater than    1996
+       ND             Not detected      47
+        E                Estimated       2
+
+=== 9. Result values that aren't plain numbers (OC Enterococcus)  (0.2s, 0 rows)
+Empty DataFrame
+Columns: [result, n_rows]
+Index: []
+
+=== 10. Sample types (regular results vs. duplicates / QA samples)  (0.2s, 2 rows)
+sampletype  n_rows
+   Results  270346
+     AB411       3
+
+=== 11. Exact duplicate measurements (same station, date, time, type, value)  (0.2s, 1 rows)
+ duplicate_groups  extra_rows
+                1         1.0
+
+=== 12. Bonus field-condition columns: how often are they filled in? (OC Enterococcus)  (0.2s, 1 rows)
+ n_rows  has_weather  has_storm_drain_flow  has_surf_height
+ 270349            1                     1                1
+
+=== 13. Weather values recorded at sampling time (OC Enterococcus)  (0.2s, 2 rows)
+weather  n_rows
+    NaN  270348
+      0       1
