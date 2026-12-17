@@ -1,0 +1,16 @@
+
+=== Data quality tests  (0.0s, 13 rows)
+                                                test  failures  max_allowed status
+                        analysis: one row per sample         0            0   PASS
+analysis: prior 72h rain known for >= 98% of samples         4           41   PASS
+          rain: daily totals between 0 and 10 inches         0            0   PASS
+                            rain: missing days <= 1%         2           37   PASS
+                     rain: one row per gauge per day         0            0   PASS
+                 samples: ambiguous exceedance <= 5%        38          102   PASS
+           samples: dates inside the analysis window         0            0   PASS
+                     samples: every station has data         0            0   PASS
+                   samples: lab method is CFU or MPN         0            0   PASS
+                   samples: no exact duplicates left         0            0   PASS
+                         samples: only my 8 stations         0            0   PASS
+                  samples: qualifier is a known code         0            0   PASS
+             samples: result value present unless ND         0            0   PASS

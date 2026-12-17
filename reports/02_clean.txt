@@ -1,0 +1,43 @@
+
+=== Rows per table  (0.0s, 4 rows)
+          tbl  n_rows
+samples_clean    2048
+   rain_daily    3682
+  rain_events     230
+     analysis    2048
+
+=== Samples per spot / station, with exceedance rate (first sample of the day only)  (0.0s, 8 rows)
+          spot station_code  n_samples  n_ambiguous  pct_exceeding
+      Blackies          15S        256            4            4.8
+      Blackies           9S        255            4            6.0
+   Bolsa Chica          33N        249            5            1.6
+   Bolsa Chica          39N        253            8            3.7
+Corona del Mar          29S        251            7            1.6
+        Doheny          S-0        256            0           14.8
+        Doheny        SJC1Z        275            7           27.6
+     The Wedge          27S        253            3            2.0
+
+=== Rain data coverage by gauge  (0.0s, 4 rows)
+gauge_zone       prcp_source  n_days
+     north             gauge    1839
+     north           missing       2
+     south filled_from_north     179
+     south             gauge    1662
+
+=== Exceedance rate by days since rain (first sample of the day, all spots)  (0.0s, 15 rows)
+ days_since_rain  n_samples  pct_exceeding
+               1        102           46.1
+               2         53           22.6
+               3         57           12.3
+               4         54           16.7
+               5         63           11.1
+               6         63           11.1
+               7         57           15.8
+               8         37           13.5
+               9         43            4.7
+              10         24            0.0
+              11         30           16.7
+              12         35           14.3
+              13         46           15.2
+              14         22            9.1
+            <NA>       1324            2.8
