@@ -35,6 +35,7 @@ MAX_RETRIES = 3
 # from data.ca.gov and publish.data.ca.gov.
 _DATASET = "dataset/b9c8ce91-40ff-4ad3-8164-bc17c46afb44/resource"
 _HOSTS = ["https://data.ca.gov", "https://publish.data.ca.gov"]
+_GHCN = "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access"
 
 
 def _urls(path: str) -> list[str]:
@@ -62,6 +63,15 @@ SOURCES: dict[str, list[str]] = {
     "beachwatch_data_dictionary.pdf": _urls(
         f"{_DATASET}/4744ce19-b2e6-48cc-9fe5-95f460bee7e0/download/beach-watch-data-dictionary.pdf"
     ),
+    # NOAA GHCN-Daily rain gauges. PRCP is daily precipitation in tenths of mm.
+    # North gauge: Bolsa Chica, Newport (15S, 9S), Corona del Mar, The Wedge
+    "rain_newport_harbor_USC00046175.csv": [
+        f"{_GHCN}/USC00046175.csv"
+    ],
+    # South gauge: Doheny / San Juan Creek (CoCoRaHS volunteer gauge)
+    "rain_san_juan_capistrano_US1CAOR0070.csv": [
+        f"{_GHCN}/US1CAOR0070.csv"
+    ],
 }
 
 
