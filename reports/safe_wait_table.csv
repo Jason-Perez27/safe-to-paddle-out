@@ -1,0 +1,16 @@
+spot,storm,day1_risk,safe_from_day (best estimate),safe_from_day (cautious)
+Doheny,light (0.3 in),0.5169781356018582,8.0,
+Doheny,moderate (1 in),0.7658129084497314,13.0,
+Doheny,heavy (2 in),0.9034409214679168,,
+Blackies,light (0.3 in),0.12002825424604324,1.0,1.0
+Blackies,moderate (1 in),0.2941560578774443,2.0,3.0
+Blackies,heavy (2 in),0.543875457544965,3.0,5.0
+Bolsa Chica,light (0.3 in),0.03041920795642112,1.0,1.0
+Bolsa Chica,moderate (1 in),0.08747115173683538,1.0,1.0
+Bolsa Chica,heavy (2 in),0.21523184538467716,1.0,2.0
+Corona del Mar,light (0.3 in),0.03172780287294465,1.0,1.0
+Corona del Mar,moderate (1 in),0.09100368964161462,1.0,1.0
+Corona del Mar,heavy (2 in),0.22266502459162577,1.0,3.0
+The Wedge,light (0.3 in),0.023820325322046147,1.0,1.0
+The Wedge,moderate (1 in),0.0693815398326259,1.0,1.0
+The Wedge,heavy (2 in),0.17581098558567543,1.0,2.0
